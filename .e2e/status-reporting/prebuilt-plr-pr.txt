@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-iszv
+Component: test-component-prebuilt-rwndwd
+Branch: mock-plr-pr-stat-rep-iszv-p2dhqu
+CreatedAt: 2026-12-02T17:19:54Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
