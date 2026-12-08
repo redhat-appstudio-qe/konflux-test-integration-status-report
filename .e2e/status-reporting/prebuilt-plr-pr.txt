@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-smt4
+Component: test-component-prebuilt-vyvoz1
+Branch: mock-plr-pr-stat-rep-smt4-6phi02
+CreatedAt: 2026-12-08T18:45:36Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
