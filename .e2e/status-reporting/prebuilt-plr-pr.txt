@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-ajpz
+Component: test-component-prebuilt-kb5r6a
+Branch: mock-plr-pr-stat-rep-ajpz-o3utqn
+CreatedAt: 2026-12-10T13:35:52Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
