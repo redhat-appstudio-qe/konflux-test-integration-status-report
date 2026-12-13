@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-0cmm
+Component: test-component-prebuilt-p7fbrq
+Branch: mock-plr-pr-stat-rep-0cmm-vnqy0j
+CreatedAt: 2026-12-13T00:18:10Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
