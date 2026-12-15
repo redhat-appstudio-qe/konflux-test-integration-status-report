@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-l62c
+Component: test-component-prebuilt-i851zd
+Branch: mock-plr-pr-stat-rep-l62c-pmarxs
+CreatedAt: 2026-12-15T09:25:05Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
