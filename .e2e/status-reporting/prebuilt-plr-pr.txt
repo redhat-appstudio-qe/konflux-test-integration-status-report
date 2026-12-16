@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-mfog
+Component: test-component-prebuilt-sfpbz2
+Branch: mock-plr-pr-stat-rep-mfog-e165mo
+CreatedAt: 2026-12-16T21:09:11Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
