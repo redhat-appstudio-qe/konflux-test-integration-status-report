@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-erwy
+Component: test-component-prebuilt-8alyzm
+Branch: mock-plr-pr-stat-rep-erwy-iossxa
+CreatedAt: 2026-12-20T14:50:19Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
