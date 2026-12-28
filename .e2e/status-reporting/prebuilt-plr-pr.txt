@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-jh9o
+Component: test-component-prebuilt-gekiwk
+Branch: mock-plr-pr-stat-rep-jh9o-pqbw8j
+CreatedAt: 2026-12-28T06:33:55Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
