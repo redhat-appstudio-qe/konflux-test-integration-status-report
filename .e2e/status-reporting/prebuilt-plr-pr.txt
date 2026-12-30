@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-lemu
+Component: test-component-prebuilt-shpiao
+Branch: mock-plr-pr-stat-rep-lemu-7mojn8
+CreatedAt: 2026-12-30T01:38:38Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
