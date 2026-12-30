@@ -1,0 +1,7 @@
+Temporary file for integration-service status-reporting e2e tests.
+
+Namespace: stat-rep-9tgj
+Component: test-component-prebuilt-cqiwmd
+Branch: mock-plr-pr-stat-rep-9tgj-xteame
+CreatedAt: 2026-12-30T11:46:10Z
+Purpose: provide a harmless diff for the prebuilt PipelineRun PR reporting test.
